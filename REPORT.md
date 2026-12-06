@@ -1,47 +1,46 @@
 # Pond Scanner Report
-**Scan time:** 2026-12-05 20:31 UTC
+**Scan time:** 2026-12-06 07:36 UTC
 
-**Flags this scan:** 12 
+**Flags this scan:** 11 
 
 ## 1. Funding skew (crowded positioning)
 | | Perp | Annualized funding | 24h vol |
 |---|---|---|---|
-| 🟢 | PF_SOLUSD | -495.8% | $1,822,314 |
-| 🟢 | PF_RIVERUSD | -145.7% | $3,793,757 |
-| 🟢 | PF_RUNEUSD | -137.0% | $614,083 |
-| 🟢 | PF_RAYUSD | -125.8% | $739,726 |
-| 🟢 | PF_LINKUSD | -122.5% | $787,148 |
-| 🟢 | PF_UNIUSD | +68.7% | $1,058,756 |
-| ⚪ | PF_ALICEUSD | -27.6% | $1,598,572 |
-| ⚪ | PF_SPXUSD | -26.9% | $859,854 |
+| 🟢 | PF_SOLUSD | +710.0% | $1,041,725 |
+| 🟢 | PF_AVAXUSD | -112.0% | $618,271 |
+| 🟢 | PF_RIVERUSD | -87.9% | $2,294,413 |
+| 🟢 | PF_UNIUSD | +72.1% | $583,804 |
+| 🟢 | PF_FILUSD | -36.3% | $3,178,476 |
+| 🟢 | PF_TRUMPUSD | -31.1% | $834,332 |
+| ⚪ | PF_ZROUSD | -27.5% | $563,590 |
+| ⚪ | PF_VIRTUALUSD | -18.8% | $893,227 |
 
 _🟢 = crowd paying >30%/yr to hold a side. Historically mean-reverting; also a froth gauge. Rate math is approximate._
 
 ## 2. Cross-exchange basis (US venues)
-- ⚪ **BTC** gap **0.136%** (kraken → gemini) — coinbase: $43,199.16, kraken: $43,194.00, gemini: $43,252.83
-- ⚪ **ETH** gap **0.125%** (kraken → gemini) — coinbase: $1,316.76, kraken: $1,316.60, gemini: $1,318.25
+- ⚪ **BTC** gap **0.047%** (coinbase → gemini) — coinbase: $43,825.23, kraken: $43,844.70, gemini: $43,846.00
+- ⚪ **ETH** gap **0.162%** (coinbase → gemini) — coinbase: $1,392.75, kraken: $1,394.39, gemini: $1,395.00
 
 _Gaps under ~0.3% are normal noise/fees. Persistent large gaps usually mean withdrawal friction somewhere — information either way._
 
 ## 3. Small-coin radar (ranks ~250-500, whale-free zone)
 | Coin | Rank | Mcap | 24h vol/mcap | 24h move |
 |---|---|---|---|---|
-| FIGHT (FIGHT) | #365 | $49.2M | 1.13x | +15.4% |
-| ApeCoin (APE) | #460 | $34.3M | 0.76x | -19.3% |
-| Fartcoin (FARTCOIN) | #344 | $53.3M | 0.57x | -21.9% |
+| Nervos Network (CKB) | #253 | $80.6M | 2.03x | +48.5% |
+| ZKsync (ZK) | #292 | $68.3M | 0.70x | +16.4% |
 
 _⚠️ WATCHLIST ONLY. Volume spikes in small coins are often pumps, listings, or news. Research before touching; never a buy signal by itself._
 
 ## 4. Volatility regime (feeds your momentum bot)
-- 🟢 **BTC: TRENDING** — efficiency ratio 0.74, realized vol 10d 92% vs 60d 55%
-- 🟢 **ETH: TRENDING** — efficiency ratio 0.66, realized vol 10d 74% vs 60d 60%
+- 🟢 **BTC: TRENDING** — efficiency ratio 0.69, realized vol 10d 95% vs 60d 56%
+- 🟢 **ETH: TRENDING** — efficiency ratio 0.52, realized vol 10d 83% vs 60d 60%
 
 _TRENDING = momentum strategies feed well. CHOPPY = expect your momentum bot to sit in cash a lot (correct behavior)._
 
 ## 5. Stablecoin pegs (mechanical stress gauge)
-- 🟢 **FDUSD** $0.9926 (-0.74% vs peg)
-- ⚪ **USDe** $0.9989 (-0.11% vs peg)
-- ⚪ **USDT** $0.9991 (-0.09% vs peg)
+- 🟢 **FDUSD** $0.9920 (-0.80% vs peg)
+- ⚪ **USDe** $0.9990 (-0.10% vs peg)
+- ⚪ **USDT** $0.9992 (-0.08% vs peg)
 - ⚪ **USDC** $0.9996 (-0.04% vs peg)
 - ⚪ **DAI** $1.0000 (+0.00% vs peg)
 - ⚪ **PYUSD** $1.0000 (+0.00% vs peg)
@@ -49,22 +48,22 @@ _TRENDING = momentum strategies feed well. CHOPPY = expect your momentum bot to 
 _Flags at ±0.3%. Small persistent discounts = redemption friction; large = panic. Tail risk on depegs is total loss - observation, not a trade._
 
 ## 6. Volatility spike (dislocation weather siren)
-- 🟢 **BTC** 24h vol 183% vs 30d norm 75% (2.5x)
-- 🟢 **ETH** 24h vol 216% vs 30d norm 83% (2.6x)
+- 🟢 **BTC** 24h vol 154% vs 30d norm 75% (2.1x)
+- 🟢 **ETH** 24h vol 183% vs 30d norm 84% (2.2x)
 
 _>2x = markets dislocating; spreads widen and forced flows appear. Expect the momentum bot and basis gaps to behave unusually._
 
 ## 7. Funding persistence (days each perp has stayed crowded)
 | Perp | Days crowded | Funding now | Worst seen |
 |---|---|---|---|
-| PF_RAYUSD | 3 | -125.8% | 360.2% |
-| PF_RIVERUSD | 2 | -145.7% | 200.1% |
-| PF_UNIUSD | 2 | +68.7% | 95.8% |
-| PF_SOLUSD | 1 | -495.8% | 495.8% |
-| PF_RUNEUSD | 1 | -137.0% | 144.0% |
-| PF_LINKUSD | 1 | -122.5% | 253.7% |
+| PF_RIVERUSD | 3 | -87.9% | 200.1% |
+| PF_UNIUSD | 3 | +72.1% | 95.8% |
+| PF_SOLUSD | 2 | +710.0% | 710.0% |
+| PF_AVAXUSD | 1 | -112.0% | 112.0% |
+| PF_FILUSD | 1 | -36.3% | 36.3% |
+| PF_TRUMPUSD | 1 | -31.1% | 31.1% |
 
-**Resolved since last scan:** PF_ICPUSD (crowded 2d, worst 149%), PF_NEARUSD (crowded 1d, worst 117%), PF_ATOMUSD (crowded 1d, worst 84%), PF_AVAXUSD (crowded 1d, worst 75%), PF_ZROUSD (crowded 1d, worst 38%), PF_SUIUSD (crowded 1d, worst 37%)
+**Resolved since last scan:** PF_RUNEUSD (crowded 2d, worst 144%), PF_RAYUSD (crowded 4d, worst 360%), PF_LINKUSD (crowded 2d, worst 254%)
 
 _Persistence separates blips from durable structural payments - the raw evidence file for the funding-harvest hypothesis._
 
