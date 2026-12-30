@@ -1,65 +1,65 @@
 # Pond Scanner Report
-**Scan time:** 2026-12-29 19:58 UTC
+**Scan time:** 2026-12-30 06:31 UTC
 
-**Flags this scan:** 5 
+**Flags this scan:** 7 
 
 ## 1. Funding skew (crowded positioning)
 | | Perp | Annualized funding | 24h vol |
 |---|---|---|---|
-| 🟢 | PF_RIVERUSD | +197.1% | $4,598,494 |
-| 🟢 | PF_NEARUSD | +53.2% | $3,011,793 |
-| ⚪ | PF_ETHFIUSD | -24.3% | $551,477 |
-| ⚪ | PF_MOVRUSD | +24.2% | $1,260,384 |
-| ⚪ | PF_TRUMPUSD | +21.6% | $1,028,354 |
-| ⚪ | PF_RAYUSD | +20.3% | $604,067 |
-| ⚪ | PF_UNIUSD | +16.4% | $907,636 |
-| ⚪ | PF_WLDUSD | -12.8% | $3,487,534 |
+| 🟢 | PF_RIVERUSD | +241.5% | $4,373,760 |
+| 🟢 | PF_UNIUSD | +95.3% | $709,049 |
+| 🟢 | PF_NEARUSD | +59.0% | $3,684,627 |
+| 🟢 | PF_RAYUSD | +41.0% | $507,639 |
+| 🟢 | PF_GRASSUSD | -33.1% | $1,589,599 |
+| ⚪ | PF_MOVRUSD | +27.7% | $2,208,311 |
+| ⚪ | PF_XRPUSD | +18.6% | $11,945,324 |
+| ⚪ | PF_SUIUSD | +14.6% | $4,562,244 |
 
 _🟢 = crowd paying >30%/yr to hold a side. Historically mean-reverting; also a froth gauge. Rate math is approximate._
 
 ## 2. Cross-exchange basis (US venues)
-- ⚪ **BTC** gap **0.080%** (gemini → kraken) — coinbase: $47,781.47, kraken: $47,788.70, gemini: $47,750.54
-- ⚪ **ETH** gap **0.044%** (gemini → kraken) — coinbase: $1,529.53, kraken: $1,529.84, gemini: $1,529.17
+- ⚪ **BTC** gap **0.017%** (coinbase → kraken) — coinbase: $48,715.81, kraken: $48,724.10, gemini: $48,722.00
+- ⚪ **ETH** gap **0.155%** (gemini → kraken) — coinbase: $1,577.95, kraken: $1,578.90, gemini: $1,576.45
 
 _Gaps under ~0.3% are normal noise/fees. Persistent large gaps usually mean withdrawal friction somewhere — information either way._
 
 ## 3. Small-coin radar (ranks ~250-500, whale-free zone)
 | Coin | Rank | Mcap | 24h vol/mcap | 24h move |
 |---|---|---|---|---|
-| Clovis Network (CLO) | #479 | $33.4M | 1.28x | +98.5% |
-| Frax (prev. FXS) (FRAX) | #459 | $35.8M | 0.76x | -40.1% |
+| HOME (HOME) | #295 | $70.2M | 2.18x | +20.7% |
 
 _⚠️ WATCHLIST ONLY. Volume spikes in small coins are often pumps, listings, or news. Research before touching; never a buy signal by itself._
 
 ## 4. Volatility regime (feeds your momentum bot)
-- 🔴 **BTC: CHOPPY** — efficiency ratio 0.12, realized vol 10d 57% vs 60d 69%
-- 🔴 **ETH: CHOPPY** — efficiency ratio 0.03, realized vol 10d 42% vs 60d 70%
+- 🔴 **BTC: CHOPPY** — efficiency ratio 0.10, realized vol 10d 56% vs 60d 69%
+- 🟡 **ETH: MIXED** — efficiency ratio 0.20, realized vol 10d 43% vs 60d 70%
 
 _TRENDING = momentum strategies feed well. CHOPPY = expect your momentum bot to sit in cash a lot (correct behavior)._
 
 ## 5. Stablecoin pegs (mechanical stress gauge)
-- 🟢 **FDUSD** $0.9965 (-0.35% vs peg)
+- 🟢 **FDUSD** $0.9964 (-0.36% vs peg)
 - ⚪ **USDT** $0.9992 (-0.08% vs peg)
-- ⚪ **USDe** $0.9994 (-0.06% vs peg)
+- ⚪ **USDe** $0.9996 (-0.04% vs peg)
 - ⚪ **USDC** $0.9997 (-0.03% vs peg)
+- ⚪ **PYUSD** $1.0000 (-0.00% vs peg)
 - ⚪ **DAI** $1.0000 (+0.00% vs peg)
-- ⚪ **PYUSD** $1.0000 (+0.00% vs peg)
 
 _Flags at ±0.3%. Small persistent discounts = redemption friction; large = panic. Tail risk on depegs is total loss - observation, not a trade._
 
 ## 6. Volatility spike (dislocation weather siren)
-- ⚪ **BTC** 24h vol 31% vs 30d norm 77% (0.4x)
-- ⚪ **ETH** 24h vol 38% vs 30d norm 80% (0.5x)
+- ⚪ **BTC** 24h vol 43% vs 30d norm 77% (0.6x)
+- ⚪ **ETH** 24h vol 51% vs 30d norm 80% (0.6x)
 
 _>2x = markets dislocating; spreads widen and forced flows appear. Expect the momentum bot and basis gaps to behave unusually._
 
 ## 7. Funding persistence (days each perp has stayed crowded)
 | Perp | Days crowded | Funding now | Worst seen |
 |---|---|---|---|
-| PF_RIVERUSD | 3 | +197.1% | 197.1% |
-| PF_NEARUSD | 1 | +53.2% | 87.9% |
-
-**Resolved since last scan:** PF_MOVRUSD (crowded 4d, worst 309%), PF_RENDERUSD (crowded 1d, worst 35%)
+| PF_RIVERUSD | 4 | +241.5% | 241.5% |
+| PF_NEARUSD | 2 | +59.0% | 87.9% |
+| PF_UNIUSD | 1 | +95.3% | 95.3% |
+| PF_RAYUSD | 1 | +41.0% | 41.0% |
+| PF_GRASSUSD | 1 | -33.1% | 33.1% |
 
 _Persistence separates blips from durable structural payments - the raw evidence file for the funding-harvest hypothesis._
 
